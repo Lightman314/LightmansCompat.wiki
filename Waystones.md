@@ -7,7 +7,7 @@ In 1.21+ the Waystones mod has a config file that allows you to customize your w
 #### lcompat:add_money_cost(money_value)
 Similar to the built-in `add_xp_cost` modifier, it adds the specified money value to the warp cost.
 
-Example: `[is_interdimensional] lcompat:add_money_cost(coin;5-lightmanscurrency:coin_gold)"`
+Example: `"[is_interdimensional] lcompat:add_money_cost(coin;5-lightmanscurrency:coin_gold)"`
 
 Note: If the current warp cost is a different/incompatible money type, the existing cost will be overwritten with this new value.
 
