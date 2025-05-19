@@ -24,7 +24,7 @@ Note: If the current warp cost is a different/incompatible money type, the exist
 #### lcompat:multiply_money_cost(multiplier)
 Similar to the built-in `multiply_xp_cost` modifier, it multiplies the current warp cost by the given multiplier.
 
-Example: `"[source_is_warp_plate] multiply_money_cost(0)"`
+Example: `"[source_is_warp_plate] lcompat:multiply_money_cost(0)"`
 
 #### lcompat:min_money_cost(money_value) & lcompat:max_money_cost(money_value)
 Similar to the built-in `min_xp_cost` & `max_xp_cost` modifier, it applies a minimum/maximum warp cost to the current monetary cost.
